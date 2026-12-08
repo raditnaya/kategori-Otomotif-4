@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoRent - Rental & Sewa Kendaraan Terpercaya</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Notifikasi / Toast Alert -->
+    <div id="toast-notification" class="toast hidden"></div>
+
+    <!-- Navbar Fixed -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <span class="logo-text">Auto<span class="highlight">Rent</span></span>
+        </a>
+        <nav class="nav-links">
+          <a href="index.html" class="active">Beranda</a>
+          <a href="armada.html">Armada</a>
+          <a href="syarat.html">Syarat & Ketentuan</a>
+          <a href="reservasi.html">Reservasi</a>
+          <a href="kontak.html">Kontak</a>
+        </nav>
+        <a href="reservasi.html" class="btn btn-accent">Sewa Sekarang</a>
+      </div>
+    </header>
+
+    <!-- Hero Section (Tanpa Quick Search Bar) -->
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Sewa Mobil Mudah, Transparan & Terpercaya</h1>
+        <p>Nikmati perjalanan nyaman dengan pilihan kendaraan terawat, lepas kunci atau dengan pengemudi profesional.</p>
+        <div class="hero-actions">
+          <a href="armada.html" class="btn btn-accent btn-lg">Lihat Katalog Armada</a>
+          <a href="reservasi.html" class="btn btn-outline-light btn-lg">Pesan Sekarang</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Armada Unggulan (Dengan Link Foto) -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Armada Unggulan</h2>
+        <div class="card-grid">
+          <div class="card">
+            <div class="card-badge available">Tersedia</div>
+            <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=80" alt="Toyota Avanza Veloz" class="card-img" />
+            <div class="card-body">
+              <h3>Toyota Avanza Veloz</h3>
+              <p class="card-subtitle">MPV | Matic</p>
+              <div class="card-specs">
+                <span>7 Kursi</span>
+                <span>Bensin</span>
+                <span>AC Dual</span>
+              </div>
+              <div class="card-footer">
+                <div class="price">Rp 450.000 <span>/ hari</span></div>
+                <a href="reservasi.html?unit=avanza" class="btn btn-primary btn-sm">Pesan</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-badge available">Tersedia</div>
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=600&q=80" alt="Toyota Innova Zenix" class="card-img" />
+            <div class="card-body">
+              <h3>Toyota Innova Zenix</h3>
+              <p class="card-subtitle">MPV Medium | Matic</p>
+              <div class="card-specs">
+                <span>7 Kursi</span>
+                <span>Hybrid</span>
+                <span>AC Rear</span>
+              </div>
+              <div class="card-footer">
+                <div class="price">Rp 750.000 <span>/ hari</span></div>
+                <a href="reservasi.html?unit=zenix" class="btn btn-primary btn-sm">Pesan</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-badge available">Tersedia</div>
+            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80" alt="Mitsubishi Pajero Sport" class="card-img" />
+            <div class="card-body">
+              <h3>Mitsubishi Pajero Sport</h3>
+              <p class="card-subtitle">SUV | Matic</p>
+              <div class="card-specs">
+                <span>7 Kursi</span>
+                <span>Diesel</span>
+                <span>Sunroof</span>
+              </div>
+              <div class="card-footer">
+                <div class="price">Rp 1.100.000 <span>/ hari</span></div>
+                <a href="reservasi.html?unit=pajero" class="btn btn-primary btn-sm">Pesan</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keunggulan Layanan -->
+    <section class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Keunggulan Layanan Kami</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">&#128737;</div>
+            <h3>Asuransi All-Risk</h3>
+            <p>Seluruh armada dilindungi asuransi komprehensif untuk rasa aman ekstra.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#128695;</div>
+            <h3>Unit Terawat</h3>
+            <p>Servis rutin berkala dan pembersihan menyeluruh setiap sebelum diserahkan.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#128222;</div>
+            <h3>Bantuan 24/7</h3>
+            <p>Tim support siap membantu kendala darurat di jalan kapan pun Anda butuhkan.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#128178;</div>
+            <h3>Tanpa Biaya Tersembunyi</h3>
+            <p>Kalkulasi transparan sejak awal tanpa sepeser pun biaya tak terduga.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimoni Pelanggan -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Apa Kata Mereka</h2>
+        <div class="card-grid">
+          <div class="testimonial-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">"Proses sewa lepas kunci sangat cepat. Mobil bersih, wangi, dan kondisi mesin prima. Sangat direkomendasikan!"</p>
+            <div class="testimonial-author">
+              <strong>Budi Santoso</strong>
+              <span>Pelanggan Lepas Kunci</span>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">"Driver sangat ramah dan paham rute luar kota. Perjalanan bisnis kami jadi sangat efisien dan nyaman."</p>
+            <div class="testimonial-author">
+              <strong>Siti Rahma</strong>
+              <span>Pelanggan +Driver</span>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+            <p class="testimonial-text">"Harga transparan sesuai yang tertera di web. Tidak ada pungutan aneh-aneh saat pengembalian."</p>
+            <div class="testimonial-author">
+              <strong>Rian Pratama</strong>
+              <span>Pelanggan Bulanan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3>AutoRent</h3>
+          <p>Solusi kebutuhan transportasi harian, mingguan, dan bulanan terpercaya dengan layanan profesional.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi Cepat</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="armada.html">Direktori Armada</a></li>
+            <li><a href="syarat.html">Syarat & Ketentuan</a></li>
+            <li><a href="reservasi.html">Form Reservasi</a></li>
+            <li><a href="kontak.html">Kontak & Lokasi</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Jam Operasional</h4>
+          <p>Senin - Minggu: 07.00 - 22.00 WIB</p>
+          <p>Layanan Darurat: 24 Jam Nonstop</p>
+        </div>
+        <div class="footer-col">
+          <h4>Media Sosial</h4>
+          <div class="social-links"><a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">WhatsApp</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>&copy; 2026 AutoRent Platform. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

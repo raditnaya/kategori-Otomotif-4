@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulir Reservasi - AutoRent</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Notifikasi / Toast Alert -->
+    <div id="toast-notification" class="toast hidden"></div>
+
+    <!-- Navbar Fixed -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <span class="logo-text">Auto<span class="highlight">Rent</span></span>
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Beranda</a>
+          <a href="armada.html">Armada</a>
+          <a href="syarat.html">Syarat & Ketentuan</a>
+          <a href="reservasi.html" class="active">Reservasi</a>
+          <a href="kontak.html">Kontak</a>
+        </nav>
+        <a href="reservasi.html" class="btn btn-accent">Sewa Sekarang</a>
+      </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Formulir Reservasi Kendaraan</h1>
+        <p>Lengkapi formulir di bawah ini untuk pemesanan cepat dan konfirmasi instan.</p>
+      </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="section">
+      <div class="container booking-layout">
+        <!-- Form Main -->
+        <div class="booking-form-wrap">
+          <form id="booking-form">
+            <!-- Step 1 -->
+            <div class="form-step">
+              <h3>Step 1: Pilih Kendaraan & Tipe Sewa</h3>
+
+              <div class="form-group">
+                <label for="select-unit">Unit Kendaraan</label>
+                <select id="select-unit" class="form-control" required>
+                  <option value="" data-price="0">-- Pilih Unit --</option>
+                  <option value="brio" data-price="350000">Honda Brio RS - Rp 350.000/hari</option>
+                  <option value="avanza" data-price="450000">Toyota Avanza Veloz - Rp 450.000/hari</option>
+                  <option value="ertiga" data-price="400000">Suzuki Ertiga GX - Rp 400.000/hari</option>
+                  <option value="crv" data-price="900000">Honda CR-V Turbo - Rp 900.000/hari</option>
+                  <option value="pajero" data-price="1100000">Mitsubishi Pajero Sport - Rp 1.100.000/hari</option>
+                  <option value="alphard" data-price="2500000">Toyota Alphard - Rp 2.500.000/hari</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Tipe Layanan Sewa</label>
+                <div class="radio-group">
+                  <label><input type="radio" name="tipe_sewa" value="lepas-kunci" checked /> Lepas Kunci (Self-Drive)</label>
+                  <label><input type="radio" name="tipe_sewa" value="driver" /> Dengan Driver (+ Rp 150.000/hari)</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="form-step">
+              <h3>Step 2: Tanggal & Waktu Sewa</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="tgl-mulai">Tanggal Penjemputan</label>
+                  <input type="date" id="tgl-mulai" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="tgl-selesai">Tanggal Pengembalian</label>
+                  <input type="date" id="tgl-selesai" class="form-control" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="jam-jemput">Jam Penjemputan</label>
+                  <input type="time" id="jam-jemput" class="form-control" required />
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="form-step">
+              <h3>Step 3: Lokasi Penjemputan</h3>
+              <div class="form-group">
+                <label for="select-lokasi">Pilih Opsi Lokasi</label>
+                <select id="select-lokasi" class="form-control" required>
+                  <option value="pool" data-fee="0">Ambil Mandiri di Pool Utama (Bebas Biaya)</option>
+                  <option value="bandara" data-fee="50000">Antar-Jemput Bandara (+ Rp 50.000)</option>
+                  <option value="hotel" data-fee="75000">Antar-Jemput Hotel / Alamat Rumah (+ Rp 75.000)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="alamat-detail">Alamat Detail Penjemputan</label>
+                <textarea id="alamat-detail" class="form-control" rows="2" placeholder="Masukkan alamat lengkap atau nama hotel..."></textarea>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="form-step">
+              <h3>Step 4: Data Diri Penyewa</h3>
+              <div class="form-group">
+                <label for="nama-penyewa">Nama Lengkap (Sesuai KTP)</label>
+                <input type="text" id="nama-penyewa" class="form-control" required placeholder="Contoh: Ahmad Subagja" />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="wa-penyewa">Nomor WhatsApp</label>
+                  <input type="tel" id="wa-penyewa" class="form-control" required placeholder="081234567890" />
+                </div>
+                <div class="form-group">
+                  <label for="email-penyewa">Email Aktif</label>
+                  <input type="email" id="email-penyewa" class="form-control" required placeholder="nama@email.com" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="file-ktp">Unggah Identitas KTP / SIM (PDF/JPG)</label>
+                <input type="file" id="file-ktp" class="form-control" accept="image/*,.pdf" />
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-accent btn-block btn-lg">Konfirmasi & Kirim Pesanan</button>
+          </form>
+        </div>
+
+        <!-- Sidebar Kalkulator Summary -->
+        <aside class="booking-summary-sidebar">
+          <div class="summary-card">
+            <h3>Ringkasan Estimasi Biaya</h3>
+            <hr />
+            <div class="summary-item">
+              <span>Unit Kendaraan:</span>
+              <strong id="summary-unit">-</strong>
+            </div>
+            <div class="summary-item">
+              <span>Harga Per Hari:</span>
+              <strong id="summary-harga-hari">Rp 0</strong>
+            </div>
+            <div class="summary-item">
+              <span>Durasi Sewa:</span>
+              <strong id="summary-durasi">0 Hari</strong>
+            </div>
+            <div class="summary-item">
+              <span>Layanan Driver:</span>
+              <strong id="summary-driver">Rp 0</strong>
+            </div>
+            <div class="summary-item">
+              <span>Biaya Lokasi Antar:</span>
+              <strong id="summary-lokasi">Rp 0</strong>
+            </div>
+            <hr />
+            <div class="summary-total">
+              <span>Total Estimasi:</span>
+              <span id="summary-total" class="total-price">Rp 0</span>
+            </div>
+            <p class="summary-note">*Belum termasuk deposit keamanan sebesar Rp 500.000 untuk lepas kunci.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3>AutoRent</h3>
+          <p>Solusi kebutuhan transportasi harian, mingguan, dan bulanan terpercaya dengan layanan profesional.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi Cepat</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="armada.html">Direktori Armada</a></li>
+            <li><a href="syarat.html">Syarat & Ketentuan</a></li>
+            <li><a href="reservasi.html">Form Reservasi</a></li>
+            <li><a href="kontak.html">Kontak & Lokasi</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Jam Operasional</h4>
+          <p>Senin - Minggu: 07.00 - 22.00 WIB</p>
+          <p>Layanan Darurat: 24 Jam Nonstop</p>
+        </div>
+        <div class="footer-col">
+          <h4>Media Sosial</h4>
+          <div class="social-links"><a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">WhatsApp</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>&copy; 2026 AutoRent Platform. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

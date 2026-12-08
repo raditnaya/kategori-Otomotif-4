@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak & Lokasi - AutoRent</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Notifikasi / Toast Alert -->
+    <div id="toast-notification" class="toast hidden"></div>
+
+    <!-- Navbar Fixed -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <span class="logo-text">Auto<span class="highlight">Rent</span></span>
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Beranda</a>
+          <a href="armada.html">Armada</a>
+          <a href="syarat.html">Syarat & Ketentuan</a>
+          <a href="reservasi.html">Reservasi</a>
+          <a href="kontak.html" class="active">Kontak</a>
+        </nav>
+        <a href="reservasi.html" class="btn btn-accent">Sewa Sekarang</a>
+      </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Hubungi Kami & Lokasi Pool</h1>
+        <p>Tim kami siap melayani pertanyaan dan kebutuhan informasi Anda 24 jam.</p>
+      </div>
+    </section>
+
+    <!-- Location & Emergency (Dengan Peta Interaktif) -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-top-grid">
+          <!-- Map iframe -->
+          <div class="map-container">
+            <h3>Peta Lokasi Pool Utama</h3>
+            <div class="map-wrapper">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.273767856417!2d106.81845187499035!3d-6.227588393760493!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e49cd5405d%3A0x289728cb174e9089!2sSudirman%20Central%20Business%20District!5e0!2m3!1sid!2sid!4v1710000000000!5m2!1sid!2sid"
+                width="100%"
+                height="300"
+                style="border: 0; border-radius: 8px"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+            <p class="map-address"><strong>Alamat Pool Utama:</strong> Kawasan SCBD, Jl. Jend. Sudirman No.52-53, Jakarta Selatan.</p>
+          </div>
+
+          <!-- Emergency Card -->
+          <div class="emergency-card">
+            <h2>Emergency Call 24/7</h2>
+            <p>Butuh kendala bantuan darurat di jalan, mogok, atau kecelakaan?</p>
+            <div class="phone-box">
+              <span class="phone-icon">&#128222;</span>
+              <span class="phone-number">0812-9999-8888</span>
+            </div>
+            <p>WhatsApp Hotline: <strong>0812-9999-7777</strong></p>
+            <a href="https://wa.me/6281299997777" target="_blank" class="btn btn-accent btn-block">Chat WhatsApp Sekarang</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form & FAQ Accordion -->
+    <section class="section bg-light">
+      <div class="container contact-bottom-grid">
+        <!-- Form Pesan -->
+        <div class="contact-form-wrap">
+          <h2>Kirim Pesan Umum</h2>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="contact-name">Nama Lengkap</label>
+              <input type="text" id="contact-name" class="form-control" required placeholder="Nama Anda" />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" class="form-control" required placeholder="email@contoh.com" />
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subjek</label>
+              <input type="text" id="contact-subject" class="form-control" placeholder="Pertanyaan Sewa / Kerjasama" />
+            </div>
+            <div class="form-group">
+              <label for="contact-msg">Pesan</label>
+              <textarea id="contact-msg" class="form-control" rows="4" required placeholder="Tuliskan pesan Anda..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Kirim Pesan</button>
+          </form>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="faq-wrap">
+          <h2>Frequently Asked Questions (FAQ)</h2>
+
+          <div class="accordion">
+            <div class="accordion-item">
+              <button class="accordion-header">Bagaimana cara memesan sewa mobil lepas kunci? <span class="icon">+</span></button>
+              <div class="accordion-content">
+                <p>Anda cukup memilih unit di menu Armada atau halaman Reservasi, memilih tipe "Lepas Kunci", lalu melengkapi data diri serta dokumen verifikasi seperti KTP dan SIM A.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header">Apakah harga sewa sudah termasuk BBM dan Tol? <span class="icon">+</span></button>
+              <div class="accordion-content">
+                <p>Harga sewa standar yang tertera belum termasuk BBM, e-Toll, dan biaya parkir. Kecuali Anda memilih paket All-In khusus melalui layanan customer care kami.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header">Bagaimana jika terjadi kendala mesin di jalan? <span class="icon">+</span></button>
+              <div class="accordion-content">
+                <p>Segera hubungi Emergency Hotline 24 Jam kami. Tim mekanik atau unit pengganti akan segera dikirimkan ke lokasi Anda tanpa biaya tambahan selama bukan kelalaian penyewa.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header">Apakah kendaraan bisa diantar ke lokasi saya? <span class="icon">+</span></button>
+              <div class="accordion-content">
+                <p>Bisa. Kami melayani layanan Antar-Jemput ke Bandara, Stasiun, Hotel, maupun alamat tempat tinggal Anda dengan opsi biaya pengantaran yang sangat terjangkau.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3>AutoRent</h3>
+          <p>Solusi kebutuhan transportasi harian, mingguan, dan bulanan terpercaya dengan layanan profesional.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi Cepat</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="armada.html">Direktori Armada</a></li>
+            <li><a href="syarat.html">Syarat & Ketentuan</a></li>
+            <li><a href="reservasi.html">Form Reservasi</a></li>
+            <li><a href="kontak.html">Kontak & Lokasi</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Jam Operasional</h4>
+          <p>Senin - Minggu: 07.00 - 22.00 WIB</p>
+          <p>Layanan Darurat: 24 Jam Nonstop</p>
+        </div>
+        <div class="footer-col">
+          <h4>Media Sosial</h4>
+          <div class="social-links"><a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">WhatsApp</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>&copy; 2026 AutoRent Platform. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

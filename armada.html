@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katalog Armada - AutoRent</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Notifikasi / Toast Alert -->
+    <div id="toast-notification" class="toast hidden"></div>
+
+    <!-- Navbar Fixed -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <span class="logo-text">Auto<span class="highlight">Rent</span></span>
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Beranda</a>
+          <a href="armada.html" class="active">Armada</a>
+          <a href="syarat.html">Syarat & Ketentuan</a>
+          <a href="reservasi.html">Reservasi</a>
+          <a href="kontak.html">Kontak</a>
+        </nav>
+        <a href="reservasi.html" class="btn btn-accent">Sewa Sekarang</a>
+      </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Katalog Armada Kendaraan</h1>
+        <p>Pilih unit kendaraan yang sesuai dengan kebutuhan perjalanan Anda.</p>
+      </div>
+    </section>
+
+    <!-- Content Katalog (Sidebar + Grid dengan Link Foto) -->
+    <section class="section">
+      <div class="container catalog-layout">
+        <!-- Sidebar Filter -->
+        <aside class="sidebar-filter">
+          <h3>Filter Armada</h3>
+
+          <div class="filter-group">
+            <h4>Kategori Kendaraan</h4>
+            <label><input type="checkbox" class="filter-kategori" value="city" /> City Car</label>
+            <label><input type="checkbox" class="filter-kategori" value="mpv" /> MPV</label>
+            <label><input type="checkbox" class="filter-kategori" value="suv" /> SUV</label>
+            <label><input type="checkbox" class="filter-kategori" value="luxury" /> Luxury</label>
+          </div>
+
+          <div class="filter-group">
+            <h4>Transmisi</h4>
+            <label><input type="checkbox" class="filter-transmisi" value="manual" /> Manual</label>
+            <label><input type="checkbox" class="filter-transmisi" value="matic" /> Automatic</label>
+          </div>
+
+          <div class="filter-group">
+            <h4>Opsi Sewa</h4>
+            <label><input type="checkbox" class="filter-opsi" value="lepas-kunci" /> Lepas Kunci</label>
+            <label><input type="checkbox" class="filter-opsi" value="with-driver" /> Dengan Driver</label>
+          </div>
+
+          <button id="btn-reset-filter" class="btn btn-outline btn-block">Reset Filter</button>
+        </aside>
+
+        <!-- Grid Catalog (Link Gambar Aktif) -->
+        <main class="catalog-grid" id="armada-grid">
+          <!-- Unit 1 -->
+          <div class="card armada-card" data-kategori="city" data-transmisi="matic" data-opsi="lepas-kunci with-driver">
+            <div class="card-badge available">Tersedia</div>
+            <img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=600&q=80" alt="Honda Brio RS" class="card-img" />
+            <div class="card-body">
+              <h3>Honda Brio RS</h3>
+              <p class="card-subtitle">City Car | Matic</p>
+              <div class="card-specs-detail">
+                <div><strong>BBM:</strong> Bensin</div>
+                <div><strong>Kursi:</strong> 5 Seat</div>
+                <div><strong>Bagasi:</strong> 2 Koper</div>
+                <div><strong>AC:</strong> Yes</div>
+              </div>
+              <div class="card-footer">
+                <div class="price">Rp 350.000 <span>/ hari</span></div>
+                <a href="reservasi.html?unit=brio" class="btn btn-primary btn-sm">Pesan Unit Ini</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Unit 2 -->
+          <div class="card armada-card" data-kategori="mpv" data-transmisi="matic" data-opsi="lepas-kunci with-driver">
+            <div class="card-badge available">Tersedia</div>
+            <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=80" alt="Toyota Avanza Veloz" class="card-img" />
+            <div class="card-body">
+              <h3>Toyota Avanza Veloz</h3>
+              <p class="card-subtitle">MPV | Matic</p>
+              <div class="card-specs-detail">
+                <div><strong>BBM:</strong> Bensin</div>
+                <div><strong>Kursi:</strong> 7 Seat</div>
+                <div><strong>Bagasi:</strong> 3 Koper</div>
+                <div><strong>AC:</strong> Dual Zone</div>
+              </div>
+              <div class="card-footer">
+                <div class="price">Rp 450.000 <span>/ hari</span></div>
+                <a href="reservasi.html?unit=avanza" class="btn btn-primary btn-sm">Pesan Unit Ini</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Unit 3 -->
+          <div class="card armada-card" data-kategori="mpv" data-transmisi="manual" data-opsi="lepas-kunci with-driver">
+            <div class="card-badge available">Tersedia</div>
+            <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=600&q=80" alt="Suzuki Ertiga GX" class="card-img" />
+            <div class="card-body">
+              <h3>Suzuki Ertiga GX</h3>
+              <p class="card-subtitle">MPV | Manual</p>
+              <div class="card-specs-detail">
+                <div><strong>BBM:</strong> Bensin</div>
+                <div><strong>Kursi:</strong> 7 Seat</div>
+                <div><strong>Bagasi:</strong> 3 Koper</div>
+                <div><strong>AC:</strong> Double Blower</div>
+              </div>
+              <div class="card-footer">
+                <div class="price">Rp 400.000 <span>/ hari</span></div>
+                <a href="reservasi.html?unit=ertiga" class="btn btn-primary btn-sm">Pesan Unit Ini</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Unit 4 -->
+          <div class="card armada-card" data-kategori="suv" data-transmisi="matic" data-opsi="lepas-kunci with-driver">
+            <div class="card-badge available">Tersedia</div>
+            <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=600&q=80" alt="Honda CR-V Turbo" class="card-img" />
+            <div class="card-body">
+              <h3>Honda CR-V Turbo</h3>
+              <p class="card-subtitle">SUV | Matic</p>
+              <div class="card-specs-detail">
+                <div><strong>BBM:</strong> Bensin</div>
+                <div><strong>Kursi:</strong> 7 Seat</div>
+                <div><strong>Bagasi:</strong> 4 Koper</div>
+                <div><strong>AC:</strong> Climate Control</div>
+              </div>
+              <div class="card-footer">
+                <div class="price">Rp 900.000 <span>/ hari</span></div>
+                <a href="reservasi.html?unit=crv" class="btn btn-primary btn-sm">Pesan Unit Ini</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Unit 5 -->
+          <div class="card armada-card" data-kategori="suv" data-transmisi="matic" data-opsi="with-driver">
+            <div class="card-badge available">Tersedia</div>
+            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80" alt="Mitsubishi Pajero Sport" class="card-img" />
+            <div class="card-body">
+              <h3>Mitsubishi Pajero Sport</h3>
+              <p class="card-subtitle">SUV | Matic</p>
+              <div class="card-specs-detail">
+                <div><strong>BBM:</strong> Diesel</div>
+                <div><strong>Kursi:</strong> 7 Seat</div>
+                <div><strong>Bagasi:</strong> 4 Koper</div>
+                <div><strong>AC:</strong> Dual Zone</div>
+              </div>
+              <div class="card-footer">
+                <div class="price">Rp 1.100.000 <span>/ hari</span></div>
+                <a href="reservasi.html?unit=pajero" class="btn btn-primary btn-sm">Pesan Unit Ini</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Unit 6 -->
+          <div class="card armada-card" data-kategori="luxury" data-transmisi="matic" data-opsi="with-driver">
+            <div class="card-badge available">Tersedia</div>
+            <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=600&q=80" alt="Toyota Alphard" class="card-img" />
+            <div class="card-body">
+              <h3>Toyota Alphard Transformer</h3>
+              <p class="card-subtitle">Luxury MPV | Matic</p>
+              <div class="card-specs-detail">
+                <div><strong>BBM:</strong> Bensin</div>
+                <div><strong>Kursi:</strong> 7 Captain Seat</div>
+                <div><strong>Bagasi:</strong> 5 Koper</div>
+                <div><strong>AC:</strong> Triple Zone</div>
+              </div>
+              <div class="card-footer">
+                <div class="price">Rp 2.500.000 <span>/ hari</span></div>
+                <a href="reservasi.html?unit=alphard" class="btn btn-primary btn-sm">Pesan Unit Ini</a>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3>AutoRent</h3>
+          <p>Solusi kebutuhan transportasi harian, mingguan, dan bulanan terpercaya dengan layanan profesional.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi Cepat</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="armada.html">Direktori Armada</a></li>
+            <li><a href="syarat.html">Syarat & Ketentuan</a></li>
+            <li><a href="reservasi.html">Form Reservasi</a></li>
+            <li><a href="kontak.html">Kontak & Lokasi</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Jam Operasional</h4>
+          <p>Senin - Minggu: 07.00 - 22.00 WIB</p>
+          <p>Layanan Darurat: 24 Jam Nonstop</p>
+        </div>
+        <div class="footer-col">
+          <h4>Media Sosial</h4>
+          <div class="social-links"><a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">WhatsApp</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>&copy; 2026 AutoRent Platform. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
